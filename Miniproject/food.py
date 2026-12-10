@@ -77,7 +77,7 @@ def recipe_details():
     print("Recipe:", user_input)
     print(response.choices[0].message.content)
 
-def restaurant()
+def restaurant():
     while True:
         print("\n================================")
         print("       MY RESTAURANT")
