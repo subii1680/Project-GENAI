@@ -1,0 +1,30 @@
+Recipe: Chocolate Pancakes
+
+Category: Breakfast
+
+Available Ingredients: Milk, Flour, Egg, Cocoa Powder
+
+Ingredients:
+
+- 1 cup all-purpose flour
+- 1 egg
+- 3/4 cup milk
+- 2 tablespoons cocoa powder
+- 2 tablespoons sugar
+- 1 teaspoon baking powder
+- 2 tablespoons melted butter
+
+Preparation Method:
+
+1. Take a bowl and add flour, cocoa powder, sugar and baking powder.
+2. Add egg and milk.
+3. Add melted butter and mix until smooth.
+4. Heat a pan and lightly grease it.
+5. Pour a small amount of batter into the pan.
+6. Cook until bubbles appear and flip.
+7. Cook the other side until done.
+8. Serve with chocolate sauce if available.
+
+Cooking Time: 15 minutes
+
+Result: Soft and tasty chocolate pancakes.
