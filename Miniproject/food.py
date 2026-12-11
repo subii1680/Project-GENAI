@@ -1,4 +1,3 @@
-
 from openai import OpenAI
 from dotenv import load_dotenv
 import os
@@ -15,9 +14,13 @@ client = OpenAI(
     api_key=os.getenv("API_KEY")
 )
 selected_recipe = None
+def get_name(filename):
+    name = os.path.splitext(os.path.basename(filename))[0]
+    if "_" in name and name.split("_")[0].isdigit():
+        name = name.split("_", 1)[1]
+    return name.replace("_", " ").title()
 def display_menu():
     print("\n========== RESTAURANT MENU ==========")
-
     for filename in sorted(documents):
         print(get_name(filename))
 def place_order():
@@ -76,7 +79,6 @@ def recipe_details():
     print("\n========== RECIPE PREPARATION ==========")
     print("Recipe:", user_input)
     print(response.choices[0].message.content)
-
 def restaurant():
     while True:
         print("\n================================")
